@@ -1,40 +1,42 @@
 const reasons = [
   {
-    title: "Decade-deep local knowledge",
-    desc: "Ten years navigating Tanzania's port, customs and inland routes — we know the people, the paperwork and the pitfalls.",
-    icon: (
-      <path d="M12 2C7 2 4 6 4 10c0 6 8 12 8 12s8-6 8-12c0-4-3-8-8-8zm0 11a3 3 0 100-6 3 3 0 000 6z" />
-    ),
-  },
-  {
-    title: "Multi-modal under one roof",
-    desc: "Sea, air, road, customs and warehousing — one accountable team, one invoice, one point of contact.",
-    icon: <path d="M3 7l9-4 9 4-9 4-9-4zm0 5l9 4 9-4M3 17l9 4 9-4" />,
-  },
-  {
-    title: "Cross-border specialists",
-    desc: "TIR, COMESA and bilateral transit expertise into DRC, Zambia and Malawi keeps your cargo moving — not stuck at a border.",
-    icon: <path d="M3 12h18M12 3v18M5 5l14 14M19 5L5 19" />,
-  },
-  {
-    title: "Transparent communication",
-    desc: "Status updates from booking to delivery. No black boxes, no surprises — just clarity at every milestone.",
-    icon: (
-      <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
-    ),
-  },
-  {
-    title: "Compliance first",
-    desc: "Licensed clearing agents working strictly within TRA, TPA and TASAC frameworks — protecting your goods and your reputation.",
+    title: "Safe cargo handling",
+    desc: "Your parcels and goods are handled carefully from drop-off to collection or final delivery.",
     icon: (
       <path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4zM9 12l2 2 4-4" />
     ),
   },
   {
-    title: "Built for trade with China",
-    desc: "Dedicated buying-agent and consolidation services from Shanghai, Shenzhen, Guangzhou and Yiwu — and back to Dar.",
+    title: "Reliable departure schedules",
+    desc: "Regular departures on busy regional routes so your cargo and travellers keep moving.",
+    icon: <path d="M12 8v4l3 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />,
+  },
+  {
+    title: "Clear, honest pricing",
+    desc: "No hidden fees. You receive a straightforward quote before anything moves.",
     icon: (
-      <path d="M2 12h20M12 2c2.5 3 4 6.5 4 10s-1.5 7-4 10c-2.5-3-4-6.5-4-10s1.5-7 4-10z" />
+      <path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+    ),
+  },
+  {
+    title: "Countrywide regional coverage",
+    desc: "From Dar es Salaam to Morogoro, Dodoma, Arusha, Mwanza, Mbeya and beyond.",
+    icon: (
+      <path d="M12 2C7 2 4 6 4 10c0 6 8 12 8 12s8-6 8-12c0-4-3-8-8-8zm0 11a3 3 0 100-6 3 3 0 000 6z" />
+    ),
+  },
+  {
+    title: "Professional drivers",
+    desc: "Experienced, courteous drivers for car hire, events, airport transfers and cargo runs.",
+    icon: (
+      <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z" />
+    ),
+  },
+  {
+    title: "Responsive customer support",
+    desc: "A local team that answers quickly and keeps you informed at every step.",
+    icon: (
+      <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
     ),
   },
 ];
@@ -47,20 +49,20 @@ export default function WhyUs() {
           <div className="lg:col-span-4">
             <span className="section-eyebrow">Why TIC TAC</span>
             <h2 className="mt-4 font-display text-3xl font-bold text-navy-900 sm:text-4xl md:text-5xl">
-              The reasons our clients keep shipping with us.
+              The reasons our customers keep moving with us.
             </h2>
             <p className="mt-5 text-pretty text-base text-navy-600 sm:text-lg">
-              We&apos;ve earned a decade of repeat business by being faster on
-              the phone, sharper on the paperwork and more honest at the quay
-              than the competition.
+              We combine reliable transport, clear communication and local
+              market understanding to make every delivery, journey and booking
+              straightforward.
             </p>
             <div className="mt-8 rounded-2xl border border-navy-100 bg-navy-50/60 p-6">
               <p className="font-display text-lg font-semibold text-navy-900">
-                &ldquo;Cargo arrived in Lubumbashi a full week ahead of schedule —
-                TIC TAC handled customs in Dar like clockwork.&rdquo;
+                &ldquo;We send shop stock from Dar es Salaam to Dodoma every
+                week, and the communication has always been clear.&rdquo;
               </p>
               <p className="mt-3 text-sm font-semibold text-brand-600">
-                — Procurement Lead, mining client (DRC)
+                — Retail trader, Kariakoo
               </p>
             </div>
           </div>

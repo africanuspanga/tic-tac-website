@@ -7,8 +7,8 @@ import { useEffect, useState } from "react";
 const navLinks = [
   { href: "#home", label: "Home" },
   { href: "#services", label: "Services" },
+  { href: "#routes", label: "Routes" },
   { href: "#about", label: "About" },
-  { href: "#coverage", label: "Coverage" },
   { href: "#why-us", label: "Why Us" },
   { href: "#contact", label: "Contact" },
 ];

@@ -10,19 +10,19 @@ export default function CTA() {
         <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 text-center md:flex-row md:gap-12 md:text-left">
           <div className="flex-1">
             <h2 className="font-display text-3xl font-bold sm:text-4xl md:text-5xl">
-              Ready to move your cargo with a partner who answers the phone?
+              Ready to send, travel or hire a vehicle?
             </h2>
             <p className="mt-4 text-pretty text-base text-white/75 sm:text-lg">
-              Tell us your route and your cargo — we&apos;ll come back with a
-              competitive, all-in quote and a clear plan to get it moving.
+              Tell us what you need, where it is going and when you need it. Our
+              team will recommend the right service and provide a quotation.
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
             <Link href="#contact" className="btn-primary">
-              Get a Free Quote
+              Request a Quote
             </Link>
-            <Link href="#services" className="btn-ghost-white">
-              Browse services
+            <Link href="#contact" className="btn-ghost-white">
+              Call Now
             </Link>
           </div>
         </div>

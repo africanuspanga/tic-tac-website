@@ -1,23 +1,23 @@
 const partners = [
-  "DAR ES SALAAM PORT",
-  "TRA · TANZANIA REVENUE",
-  "TPA · PORTS AUTHORITY",
-  "TASAC",
-  "FIATA NETWORK",
-  "ISO 9001 PROCESSES",
-  "CHINA TRADE LANE",
-  "EAC CROSS-BORDER",
+  "CARGO DELIVERY",
+  "DOOR-TO-DOOR",
+  "CAR HIRE",
+  "BUS TICKETS",
+  "CORPORATE LOGISTICS",
+  "DAR ES SALAAM",
+  "COUNTRYWIDE COVERAGE",
+  "24/7 SUPPORT",
 ];
 
 export default function TrustStrip() {
   return (
     <section
-      aria-label="Trusted networks and certifications"
+      aria-label="Service categories"
       className="border-y border-navy-100 bg-white py-6"
     >
       <div className="container-x">
         <p className="mb-4 text-center text-xs font-semibold uppercase tracking-[0.22em] text-navy-500">
-          Operating across regulated networks &amp; trade lanes
+          One company. Every journey and delivery.
         </p>
         <div className="mask-fade-edges relative overflow-hidden">
           <div className="flex w-max animate-marquee items-center gap-12">

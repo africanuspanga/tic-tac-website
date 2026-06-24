@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "TIC TAC Logistic",
     short_name: "TIC TAC",
     description:
-      "Tanzania-based freight forwarding, clearing and forwarding company serving Tanzania, DR Congo, Zambia, Malawi and China trade lanes.",
+      "Dar es Salaam-based cargo delivery, car hire, chauffeur services and intercity bus ticket booking across Tanzania.",
     start_url: "/",
     display: "standalone",
     background_color: "#FFFFFF",

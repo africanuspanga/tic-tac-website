@@ -6,3 +6,11 @@ out
 *.log
 .vercel
 next-env.d.ts
+
+# Raw source assets — processed copies live in public/images and public/videos
+/public/new-images
+/*.jpg
+/*.jpeg
+/*.png
+/*.mp4
+/*.mov

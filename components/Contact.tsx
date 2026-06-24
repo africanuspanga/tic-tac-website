@@ -28,11 +28,11 @@ export default function Contact() {
         <div className="mx-auto max-w-3xl text-center">
           <span className="section-eyebrow">Contact us</span>
           <h2 className="mt-4 font-display text-3xl font-bold text-navy-900 sm:text-4xl md:text-5xl">
-            Let&apos;s plan your next shipment.
+            Let&apos;s get your move started.
           </h2>
           <p className="mt-5 text-pretty text-base text-navy-600 sm:text-lg">
             Send us a quick brief — we&apos;ll come back fast with a quote and
-            a clear next step.
+            the next step.
           </p>
         </div>
 
@@ -48,19 +48,19 @@ export default function Contact() {
               },
               {
                 t: "Operations",
-                v: "24/7 booking & shipment support",
+                v: "Daily departures & support",
                 icon: (
                   <path d="M12 8v4l3 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 ),
               },
               {
                 t: "Coverage",
-                v: "Tanzania · DRC · Zambia · Malawi · China",
+                v: "Cargo, car hire & tickets across Tanzania",
                 icon: <path d="M2 12h20M12 2c2.5 3 4 6.5 4 10s-1.5 7-4 10c-2.5-3-4-6.5-4-10s1.5-7 4-10z" />,
               },
               {
-                t: "Modes",
-                v: "Sea · Air · Road · Customs · Warehousing",
+                t: "Services",
+                v: "Cargo · Car Hire · Bus Tickets · Corporate",
                 icon: <path d="M3 7l9-4 9 4-9 4-9-4zm0 5l9 4 9-4M3 17l9 4 9-4" />,
               },
             ].map((item) => (
@@ -135,13 +135,11 @@ export default function Contact() {
               <Field id="service" label="Service" required>
                 <select id="service" name="service" required className="input-base">
                   <option value="">Select a service…</option>
-                  <option>Ocean Freight</option>
-                  <option>Air Freight</option>
-                  <option>Road / Cross-Border</option>
-                  <option>Customs Clearance</option>
-                  <option>Warehousing &amp; 3PL</option>
-                  <option>Project Cargo</option>
-                  <option>China–Tanzania Lane</option>
+                  <option>Cargo &amp; Parcel Transportation</option>
+                  <option>Door-to-Door Delivery</option>
+                  <option>Car Hire &amp; Chauffeur Services</option>
+                  <option>Bus Ticket Booking</option>
+                  <option>Corporate Logistics</option>
                 </select>
               </Field>
               <Field id="route" label="Route (origin → destination)">
@@ -150,17 +148,17 @@ export default function Contact() {
                   name="route"
                   type="text"
                   className="input-base"
-                  placeholder="Shenzhen → Lubumbashi"
+                  placeholder="Dar es Salaam → Dodoma"
                 />
               </Field>
-              <Field id="message" label="Cargo details" required className="sm:col-span-2">
+              <Field id="message" label="Details" required className="sm:col-span-2">
                 <textarea
                   id="message"
                   name="message"
                   required
                   rows={4}
                   className="input-base resize-y"
-                  placeholder="Type of cargo, weight/CBM, target dates, anything else we should know."
+                  placeholder="Describe your cargo, travel dates, vehicle needs or any questions."
                 />
               </Field>
             </div>

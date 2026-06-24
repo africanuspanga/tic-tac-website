@@ -3,62 +3,38 @@ import Link from "next/link";
 
 const services = [
   {
-    title: "Ocean Freight",
-    desc: "FCL, LCL and break-bulk shipping through the Port of Dar es Salaam, with optimized routings from China, the Gulf, Europe and Asia.",
-    img: "/services/ocean-freight.jpg",
+    title: "Cargo & Parcel Transportation",
+    desc: "Reliable movement of parcels, luggage, commercial goods and bulk cargo from Dar es Salaam to towns across Tanzania.",
+    img: "/images/service-cargo.jpg",
     icon: (
-      <path d="M3 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M5 16l1-5h12l1 5M7 11V7h10v4M11 7V4h2v3" />
+      <path d="M3 16h13V7H3v9zm13-6h3l2 3v4h-5M5 19a2 2 0 100-4 2 2 0 000 4zm11 0a2 2 0 100-4 2 2 0 000 4z" />
     ),
   },
   {
-    title: "Air Freight",
-    desc: "Express and consolidated airfreight via Julius Nyerere International for time-sensitive cargo, perishables and high-value goods.",
-    img: "/services/air-freight.jpg",
-    icon: <path d="M3 17l18-7-9 13-2-6-7-0z" />,
+    title: "Door-to-Door Delivery",
+    desc: "Convenient parcel collection and delivery from the sender’s location straight to the recipient.",
+    img: "/images/service-door.jpg",
+    icon: <path d="M3 21h18M5 21V12l7-5 7 5v9M9 21v-6h6v6" />,
   },
   {
-    title: "Road & Cross-Border",
-    desc: "Owned and partner truck fleets serving DR Congo, Zambia, Malawi, Burundi, Rwanda and Uganda with secure transit.",
-    img: "/services/road-freight.jpg",
+    title: "Car Hire & Chauffeur Services",
+    desc: "Clean, comfortable vehicles for business, personal travel, events and long-distance journeys — with optional driver.",
+    img: "/images/service-car.jpg",
     icon: (
-      <path d="M3 16h12V7H3v9zm12-6h3l3 4v2h-6m-8 3a2 2 0 100-4 2 2 0 000 4zm11 0a2 2 0 100-4 2 2 0 000 4z" />
+      <path d="M5 17h11V9H5v8zm11-6h2l2 3v3h-4M7 19a2 2 0 100-4 2 2 0 000 4zm9 0a2 2 0 100-4 2 2 0 000 4z" />
     ),
   },
   {
-    title: "Customs Clearance",
-    desc: "Licensed clearing and forwarding at TRA, TPA and TASAC. Tariff classification, duty assessment and bonded movements.",
-    img: "/services/customs.jpg",
-    icon: (
-      <path d="M5 10l7-6 7 6v9a2 2 0 01-2 2H7a2 2 0 01-2-2v-9zm5 4h4" />
-    ),
+    title: "Bus Ticket Booking",
+    desc: "Fast intercity bus-ticket booking with route guidance, schedule help and official operator pricing.",
+    img: "/images/service-bus.jpg",
+    icon: <path d="M4 18h16V6H4v12zm3-9h10M7 15h2m8 0h2" />,
   },
   {
-    title: "Warehousing & 3PL",
-    desc: "Secure bonded and general warehousing in Dar es Salaam with inventory, pick-pack and last-mile distribution.",
-    img: "/services/warehousing.jpg",
-    icon: <path d="M3 21V8l9-5 9 5v13M9 21v-7h6v7M3 21h18" />,
-  },
-  {
-    title: "Project Cargo",
-    desc: "Mining, energy and construction logistics — abnormal loads, route surveys and end-to-end project management.",
-    img: "/services/project-cargo.jpg",
-    icon: (
-      <path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6" />
-    ),
-  },
-  {
-    title: "China–Tanzania Lane",
-    desc: "Dedicated buying-agent, consolidation and door-to-door service from Guangzhou, Shenzhen, Shanghai and Yiwu.",
-    img: "/services/cross-border.jpg",
-    icon: <path d="M4 12h16M12 4v16M4 4l16 16M20 4L4 20" />,
-  },
-  {
-    title: "Supply Chain Advisory",
-    desc: "Route optimization, Incoterm strategy and total-landed-cost modelling for importers and exporters.",
-    img: "/services/supply-chain.jpg",
-    icon: (
-      <path d="M4 7h7l2 3h7v9a2 2 0 01-2 2H4V7zM4 7V5a2 2 0 012-2h5l2 2" />
-    ),
+    title: "Corporate Logistics",
+    desc: "Recurring cargo transport, long-term vehicle hire, event transport and dedicated account support for businesses.",
+    img: "/images/service-corporate.jpg",
+    icon: <path d="M3 21h18M5 21V10l7-4 7 4v11M9 21v-6h6v6" />,
   },
 ];
 
@@ -74,16 +50,16 @@ export default function Services() {
         <div className="mx-auto max-w-3xl text-center">
           <span className="section-eyebrow">Our Services</span>
           <h2 className="mt-4 font-display text-3xl font-bold text-navy-900 sm:text-4xl md:text-5xl">
-            One partner. Every mode. Every border.
+            One partner. Every move. Across Tanzania.
           </h2>
           <p className="mt-5 text-pretty text-base text-navy-600 sm:text-lg">
-            From the quayside in Dar es Salaam to inland depots in Lubumbashi,
-            Lusaka, Lilongwe and beyond — we engineer the move so you can focus
-            on the trade.
+            From parcels and car hire to bus tickets and corporate logistics,
+            we provide dependable transport services built for individuals,
+            traders and businesses.
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <article
               key={s.title}
@@ -94,7 +70,7 @@ export default function Services() {
                   src={s.img}
                   alt={`${s.title} — TIC TAC Logistic service`}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-navy-900/20 to-transparent" />
@@ -113,7 +89,7 @@ export default function Services() {
                   href="#contact"
                   className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition-colors hover:text-brand-700"
                 >
-                  Get a quote
+                  Request a quote
                   <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>

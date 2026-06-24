@@ -5,28 +5,27 @@ const cols = [
   {
     title: "Services",
     links: [
-      "Ocean Freight",
-      "Air Freight",
-      "Road & Cross-Border",
-      "Customs Clearance",
-      "Warehousing & 3PL",
-      "Project Cargo",
+      "Cargo & Parcel Transportation",
+      "Door-to-Door Delivery",
+      "Car Hire & Chauffeur Services",
+      "Bus Ticket Booking",
+      "Corporate Logistics",
     ],
   },
   {
-    title: "Coverage",
+    title: "Routes",
     links: [
-      "Tanzania",
-      "DR Congo",
-      "Zambia",
-      "Malawi",
-      "China",
-      "Worldwide",
+      "Dar — Dodoma",
+      "Dar — Morogoro",
+      "Dar — Arusha",
+      "Dar — Mwanza",
+      "Dar — Mbeya",
+      "Dar — Tanga",
     ],
   },
   {
     title: "Company",
-    links: ["About us", "Why TIC TAC", "How we work", "Contact"],
+    links: ["About us", "Why TIC TAC", "Fleet", "How we work", "Contact"],
   },
 ];
 
@@ -50,13 +49,13 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-5 max-w-md text-pretty text-sm leading-relaxed text-white/70">
-              Tanzania&apos;s trusted freight forwarding, clearing &amp; forwarding
-              partner. Sea, air, road, customs and warehousing — from Dar es
-              Salaam to anywhere your cargo needs to go.
+              A Dar es Salaam-based transportation and logistics company
+              providing cargo delivery, parcel transportation, car hire and
+              travel-booking support across Tanzania.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-2">
-              {["Sea", "Air", "Road", "Customs", "Warehouse"].map((m) => (
+              {["Cargo", "Car Hire", "Bus Tickets", "Door-to-Door", "Corporate"].map((m) => (
                 <span
                   key={m}
                   className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium text-white/80"
@@ -109,7 +108,7 @@ export default function Footer() {
                   {c.links.map((l) => (
                     <li key={l}>
                       <Link
-                        href="#"
+                        href="#contact"
                         className="text-white/70 transition-colors hover:text-white"
                       >
                         {l}
@@ -123,8 +122,15 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center">
-          <p>© {year} TIC TAC Logistic. All rights reserved.</p>
-          <p>Freight forwarding · Clearing &amp; forwarding · Dar es Salaam, Tanzania</p>
+          <a
+            href="https://www.driftmark.co.tz/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white/50 hover:text-white/50 no-underline"
+          >
+            © {year} TIC TAC Logistic. All rights reserved.
+          </a>
+          <p>Cargo · Car Hire · Bus Tickets · Dar es Salaam, Tanzania</p>
         </div>
       </div>
     </footer>

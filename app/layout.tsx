@@ -22,21 +22,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "TIC TAC Logistic — Freight Forwarding, Clearing & Forwarding in Tanzania",
+      "TIC TAC Logistic — Cargo, Car Hire & Bus Tickets in Tanzania",
     template: "%s · TIC TAC Logistic",
   },
   description:
-    "TIC TAC Logistic is a Tanzania-based freight forwarding, clearing and forwarding company with 10+ years of experience moving cargo across Tanzania, DR Congo, Zambia, Malawi and from China and global trade partners.",
+    "TIC TAC Logistic is a Dar es Salaam-based transportation and logistics company offering cargo and parcel delivery, car hire, chauffeur services and intercity bus ticket booking across Tanzania.",
   keywords: [
-    "freight forwarding Tanzania",
-    "clearing and forwarding Dar es Salaam",
-    "logistics Tanzania",
-    "customs clearance Dar es Salaam port",
-    "cargo from China to Tanzania",
-    "transit cargo DR Congo Zambia Malawi",
+    "cargo delivery Tanzania",
+    "parcel delivery Dar es Salaam",
+    "car hire Tanzania",
+    "bus ticket booking Dar es Salaam",
+    "door to door delivery Tanzania",
+    "corporate logistics Tanzania",
     "TIC TAC Logistic",
-    "shipping Tanzania",
-    "cross border trucking East Africa",
+    "transportation services Tanzania",
+    "regional cargo Tanzania",
   ],
   authors: [{ name: "TIC TAC Logistic" }],
   creator: "TIC TAC Logistic",
@@ -48,24 +48,24 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "TIC TAC Logistic",
     title:
-      "TIC TAC Logistic — Freight Forwarding & Clearing in Tanzania",
+      "TIC TAC Logistic — Cargo, Car Hire & Bus Tickets in Tanzania",
     description:
-      "10+ years moving cargo across Tanzania, DR Congo, Zambia, Malawi and from China. Sea, air, road freight, customs clearance and warehousing from Dar es Salaam.",
+      "Reliable cargo and parcel delivery, car hire, chauffeur services and intercity bus ticket booking from Dar es Salaam to destinations across Tanzania.",
     images: [
       {
-        url: "/about.png",
+        url: "/images/about-cargo.jpg",
         width: 1200,
         height: 630,
-        alt: "TIC TAC Logistic — Global freight forwarding from Tanzania",
+        alt: "TIC TAC Logistic — Cargo, car hire and bus tickets across Tanzania",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TIC TAC Logistic — Freight Forwarding in Tanzania",
+    title: "TIC TAC Logistic — Cargo, Car Hire & Bus Tickets in Tanzania",
     description:
-      "Sea, air and road freight, customs clearance and cross-border logistics across Tanzania, DR Congo, Zambia, Malawi and China trade lanes.",
-    images: ["/about.png"],
+      "Cargo delivery, car hire and bus ticket booking from Dar es Salaam to regions across Tanzania.",
+    images: ["/images/about-cargo.jpg"],
   },
   robots: {
     index: true,
@@ -102,23 +102,21 @@ const organizationJsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/nav-logo.png`,
   description:
-    "Freight forwarding, clearing and forwarding company based in Dar es Salaam, Tanzania with operations across DR Congo, Zambia, Malawi and trade lanes from China.",
+    "Dar es Salaam-based transportation and logistics company providing cargo and parcel delivery, car hire, chauffeur services and intercity bus ticket booking across Tanzania.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Dar es Salaam",
     addressCountry: "TZ",
   },
-  areaServed: ["Tanzania", "DR Congo", "Zambia", "Malawi", "China"],
-  foundingDate: "2014",
+  areaServed: "Tanzania",
   knowsAbout: [
-    "Freight Forwarding",
-    "Clearing and Forwarding",
-    "Customs Clearance",
-    "Ocean Freight",
-    "Air Freight",
-    "Road Freight",
-    "Cross-Border Logistics",
-    "Warehousing",
+    "Cargo Transportation",
+    "Parcel Delivery",
+    "Door-to-Door Delivery",
+    "Car Hire",
+    "Chauffeur Services",
+    "Bus Ticket Booking",
+    "Corporate Logistics",
   ],
 };
 
